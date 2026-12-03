@@ -1,0 +1,21 @@
+EARTHQUAKE PREDICTION SYSTEM
+
+WALK-FORWARD VALIDATION
+
+Dataset: USGS Earthquake Database
+Period: January 1966 – October 2016
+Total Records: 27,450
+Testing Records: 5,850
+
+Model: XGBoost Regressor
+
+Evaluation Metrics:
+- Mean Absolute Error (MAE): 0.0728
+- Root Mean Squared Error (RMSE): 0.3107
+- R² Score: 0.0556
+
+Conclusion:
+
+Walk-forward validation produced slightly better results than the original chronological test evaluation. XGBoost achieved an MAE of 0.0728, RMSE of 0.3107, and R² of 0.0556.
+
+The results indicate limited but measurable predictive performance. Further improvements and comparisons are required before making strong claims about forecasting accuracy.
